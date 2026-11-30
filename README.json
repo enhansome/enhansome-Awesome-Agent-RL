@@ -280,7 +280,7 @@
                 "open_issues": 0,
                 "owner": "StoneT2000",
                 "repo": "rfcl",
-                "stars": 67,
+                "stars": 70,
                 "topics": [
                   "manipulation",
                   "reinforcement-learning",
@@ -339,7 +339,7 @@
                 "open_issues": 103,
                 "owner": "Alibaba-NLP",
                 "repo": "DeepResearch",
-                "stars": 20193,
+                "stars": 20196,
                 "topics": [
                   "agent",
                   "alibaba",
@@ -370,7 +370,7 @@
                 "open_issues": 103,
                 "owner": "Alibaba-NLP",
                 "repo": "DeepResearch",
-                "stars": 20193,
+                "stars": 20196,
                 "topics": [
                   "agent",
                   "alibaba",
@@ -401,7 +401,7 @@
                 "open_issues": 103,
                 "owner": "Alibaba-NLP",
                 "repo": "DeepResearch",
-                "stars": 20193,
+                "stars": 20196,
                 "topics": [
                   "agent",
                   "alibaba",
@@ -432,7 +432,7 @@
                 "open_issues": 103,
                 "owner": "Alibaba-NLP",
                 "repo": "DeepResearch",
-                "stars": 20193,
+                "stars": 20196,
                 "topics": [
                   "agent",
                   "alibaba",
@@ -589,7 +589,7 @@
                 "open_issues": 0,
                 "owner": "OpenBMB",
                 "repo": "AgentCPM-GUI",
-                "stars": 1433,
+                "stars": 1434,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:35:33.419Z"
@@ -786,7 +786,7 @@
                 "open_issues": 47,
                 "owner": "SkyworkAI",
                 "repo": "Matrix-Game",
-                "stars": 3004,
+                "stars": 3007,
                 "topics": [
                   "genie",
                   "interactive-video",
@@ -1307,7 +1307,7 @@
                 "open_issues": 10,
                 "owner": "lmgame-org",
                 "repo": "GamingAgent",
-                "stars": 1015,
+                "stars": 1016,
                 "topics": [
                   "computer-use",
                   "gaming",
@@ -1333,7 +1333,7 @@
                 "open_issues": 3,
                 "owner": "balrog-ai",
                 "repo": "BALROG",
-                "stars": 278,
+                "stars": 279,
                 "topics": [
                   "agentic",
                   "benchmark",
@@ -1584,7 +1584,7 @@
                 "open_issues": 28,
                 "owner": "TheAgentCompany",
                 "repo": "TheAgentCompany",
-                "stars": 825,
+                "stars": 826,
                 "topics": [
                   "agent",
                   "ai",
@@ -1627,7 +1627,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T10:58:59.926Z",
+    "last_updated": "2026-11-30T12:19:35.307Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources about reward construction for AI agents. This repository covers cutting-edge research, and practical guides on defining and collecting rewards to build more intelligent and aligned AI agents.",
